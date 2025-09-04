@@ -1,0 +1,23 @@
+{
+  "itemGroup.mate": "Example Mod Tab",
+  "block.mate.example_block": "Example Block",
+  "item.mate.example_item": "Example Item",
+
+  "mate.configuration.title": "Mate Configs",
+  "mate.configuration.section.mate.common.toml": "Mate Configs",
+  "mate.configuration.section.mate.common.toml.title": "Mate Configs",
+  "mate.configuration.items": "Item List",
+  "mate.configuration.logDirtBlock": "Log Dirt Block",
+  "mate.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mate.configuration.magicNumber": "Magic Number",
+
+  "item.mate.mate_seeds": "Mate Seeds",
+  "item.mate.mate_leaf": "Mate Leaf",
+  "item.mate.mate_straw": "Mate Straw",
+  "item.mate.mate_cup_full": "Mate Cup Full",
+  "item.mate.mate_cup_empty": "Mate Cup Empty",
+  "item.mate.mate_kettle": "Mate Kettle",
+
+  "block.mate.mate_crop": "Mate Crop",
+  "itemGroup.mate_tab": "Mate"
+}

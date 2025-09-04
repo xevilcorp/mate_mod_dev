@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "mate:mate_cup_empty"
+    },
+    "L": {
+      "item": "mate:mate_leaf"
+    },
+    "S": {
+      "item": "mate:mate_straw"
+    }
+  },
+  "pattern": [
+    " S ",
+    " L ",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mate:mate_cup_full"
+  }
+}

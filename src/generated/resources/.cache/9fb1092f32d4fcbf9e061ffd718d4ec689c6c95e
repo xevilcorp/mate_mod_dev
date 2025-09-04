@@ -1,0 +1,7 @@
+// 1.21.1	2025-08-26T13:58:12.2660278	Recipes
+3b6e695441848eceaf325fa62d8f6b8e4668e0bf data/mate/advancement/recipes/misc/mate_cup_empty.json
+afd336e97f4f2708fc0802402204e3713abd827f data/mate/advancement/recipes/misc/mate_cup_full.json
+f18bd6b0066d5bc4263f118a2bb70d001497bfb6 data/mate/advancement/recipes/misc/mate_straw.json
+5fb65718eb13ec09dce2532fa8025b603cf2d0b2 data/mate/recipe/mate_cup_empty.json
+c42ef28cf884d30e3994392bbcf235ad77d9007b data/mate/recipe/mate_cup_full.json
+cd2f610c4f5d8bb0bcd82cb9d977410971660ba6 data/mate/recipe/mate_straw.json
